@@ -1,0 +1,548 @@
+player_id,player_name,primary_role
+1,A Ashish Reddy,All-Rounder
+2,A Chandila,All-Rounder
+3,A Chopra,Batter
+4,A Choudhary,All-Rounder
+5,A Flintoff,All-Rounder
+6,A Kumble,All-Rounder
+7,A Mishra,All-Rounder
+8,A Mithun,All-Rounder
+9,A Mukund,Batter
+10,A Mukund (sub),Fielder / Substitute
+11,A Nehra,All-Rounder
+12,A Nel,All-Rounder
+13,A Singh,All-Rounder
+14,A Symonds,All-Rounder
+15,A Uniyal,All-Rounder
+16,A Zampa,All-Rounder
+17,AA Bilakhia,Batter
+18,AA Chavan,All-Rounder
+19,AA Jhunjhunwala,All-Rounder
+20,AA Kazi,Bowler
+21,AA Noffke,All-Rounder
+22,AB Agarkar,All-Rounder
+23,AB Barath,Batter
+24,AB Dinda,All-Rounder
+25,AB McDonald,All-Rounder
+26,AB de Villiers,Batter
+27,AB de Villiers (sub),Fielder / Substitute
+28,AC Blizzard,Batter
+29,AC Gilchrist,All-Rounder
+30,AC Thomas,All-Rounder
+31,AC Voges,All-Rounder
+32,AD Mascarenhas,All-Rounder
+33,AD Mathews,All-Rounder
+34,AD Nath,Batter
+35,AD Russell,All-Rounder
+36,AF Milne,All-Rounder
+37,AG Murtaza,All-Rounder
+38,AG Paunikar,Batter
+39,AJ Finch,All-Rounder
+40,AJ Tye,All-Rounder
+41,AL Menaria,All-Rounder
+42,AM Nayar,All-Rounder
+43,AM Rahane,All-Rounder
+44,AM Rahane (sub),Fielder / Substitute
+45,AM Salvi,Bowler
+46,AN Ahmed,All-Rounder
+47,AN Ghosh,Batter
+48,AP Dole,All-Rounder
+49,AP Majumdar,Batter
+50,AP Tare,Batter
+51,AR Bawne,Batter
+52,AR Patel,All-Rounder
+53,AR Patel (sub),Fielder / Substitute
+54,AS Rajpoot,All-Rounder
+55,AS Raut,All-Rounder
+56,AS Raut (sub),Fielder / Substitute
+57,AS Yadav,Batter
+58,AT Rayudu,Batter
+59,AUK Pathan,All-Rounder
+60,AV Wankhade (sub),Fielder / Substitute
+61,Abdur Razzak,All-Rounder
+62,Anand Rajan,Bowler
+63,Anirudh Singh,Batter
+64,Ankit Sharma,All-Rounder
+65,Ankit Soni,All-Rounder
+66,Anureet Singh,All-Rounder
+67,Avesh Khan,Bowler
+68,Azhar Mahmood,All-Rounder
+69,B Akhil,All-Rounder
+70,B Aparajith (sub),Fielder / Substitute
+71,B Chipli,All-Rounder
+72,B Chipli (sub),Fielder / Substitute
+73,B Geeves,Bowler
+74,B Kumar,All-Rounder
+75,B Laughlin,All-Rounder
+76,B Lee,All-Rounder
+77,B Stanlake,Bowler
+78,B Sumanth,Batter
+79,BA Bhatt,All-Rounder
+80,BA Stokes,All-Rounder
+81,BAW Mendis,All-Rounder
+82,BB McCullum,Batter
+83,BB McCullum (sub),Fielder / Substitute
+84,BB Samantray,Batter
+85,BB Sran,All-Rounder
+86,BCJ Cutting,All-Rounder
+87,BE Hendricks,All-Rounder
+88,BJ Haddin,Batter
+89,BJ Hodge,All-Rounder
+90,BJ Rohrer,All-Rounder
+91,BMAJ Mendis,All-Rounder
+92,BR Dunk,Batter
+93,BR Dunk (sub),Fielder / Substitute
+94,BW Hilfenhaus,All-Rounder
+95,Basil Thampi,All-Rounder
+96,Bipul Sharma,All-Rounder
+97,C Ganapathy,All-Rounder
+98,C Madan,Batter
+99,C Munro,All-Rounder
+100,C Nanda,All-Rounder
+101,C de Grandhomme,All-Rounder
+102,CA Ingram,Batter
+103,CA Lynn,Batter
+104,CA Pujara,Batter
+105,CH Gayle,All-Rounder
+106,CH Morris,All-Rounder
+107,CJ Anderson,All-Rounder
+108,CJ Ferguson,Batter
+109,CJ Jordan,All-Rounder
+110,CJ Jordan (sub),Fielder / Substitute
+111,CJ McKay,All-Rounder
+112,CK Kapugedera,All-Rounder
+113,CK Langeveldt,All-Rounder
+114,CL White,All-Rounder
+115,CM Gautam,Batter
+116,CR Brathwaite,All-Rounder
+117,CR Brathwaite (sub),Fielder / Substitute
+118,CR Woakes,All-Rounder
+119,CRD Fernando,All-Rounder
+120,D Kalyankrishna,All-Rounder
+121,D Salunkhe,All-Rounder
+122,D Wiese,All-Rounder
+123,D du Preez,All-Rounder
+124,DA Miller,Batter
+125,DA Miller (sub),Fielder / Substitute
+126,DA Warner,Batter
+127,DA Warner (sub),Fielder / Substitute
+128,DAJ Bracewell,All-Rounder
+129,DB Das,Batter
+130,DB Ravi Teja,All-Rounder
+131,DE Bollinger,All-Rounder
+132,DH Yagnik,Batter
+133,DJ Bravo,All-Rounder
+134,DJ Harris,All-Rounder
+135,DJ Harris (sub),Fielder / Substitute
+136,DJ Hooda,All-Rounder
+137,DJ Hussey,All-Rounder
+138,DJ Jacobs,Batter
+139,DJ Muthuswami,All-Rounder
+140,DJ Thornely,All-Rounder
+141,DJG Sammy,All-Rounder
+142,DL Chahar,All-Rounder
+143,DL Vettori,All-Rounder
+144,DM Bravo,Batter
+145,DNT Zoysa,All-Rounder
+146,DP Nannes,All-Rounder
+147,DP Vijaykumar,All-Rounder
+148,DPMD Jayawardene,Batter
+149,DR Martyn,Batter
+150,DR Smith,All-Rounder
+151,DS Kulkarni,All-Rounder
+152,DS Lehmann,Batter
+153,DT Christian,All-Rounder
+154,DT Christian (sub),Fielder / Substitute
+155,DT Patil,Batter
+156,DW Steyn,All-Rounder
+157,EJG Morgan,Batter
+158,ER Dwivedi,Batter
+159,F Behardien,Batter
+160,F du Plessis,All-Rounder
+161,F du Plessis (sub),Fielder / Substitute
+162,FH Edwards,All-Rounder
+163,FY Fazal,All-Rounder
+164,FY Fazal (sub),Fielder / Substitute
+165,G Gambhir,Batter
+166,GB Hogg,All-Rounder
+167,GC Smith,Batter
+168,GD McGrath,All-Rounder
+169,GH Vihari,All-Rounder
+170,GJ Bailey,Batter
+171,GJ Bailey (sub),Fielder / Substitute
+172,GJ Maxwell,All-Rounder
+173,GR Napier,All-Rounder
+174,GS Sandhu,Bowler
+175,Gagandeep Singh,Bowler
+176,Gurkeerat Singh,All-Rounder
+177,H Das,Batter
+178,HH Gibbs,Batter
+179,HH Pandya,All-Rounder
+180,HH Pandya (sub),Fielder / Substitute
+181,HM Amla,Batter
+182,HV Patel,All-Rounder
+183,Harbhajan Singh,All-Rounder
+184,Harmeet Singh,All-Rounder
+185,Harmeet Singh (2),Bowler
+186,Harpreet Singh,Batter
+187,I Malhotra,All-Rounder
+188,I Sharma,All-Rounder
+189,IC Pandey,All-Rounder
+190,IK Pathan,All-Rounder
+191,IR Jaggi,Batter
+192,Imran Tahir,All-Rounder
+193,Iqbal Abdulla,All-Rounder
+194,Ishan Kishan,Batter
+195,J Arunkumar,Batter
+196,J Botha,All-Rounder
+197,J Suchith,All-Rounder
+198,J Suchith (sub),Fielder / Substitute
+199,J Syed Mohammad,All-Rounder
+200,J Theron,All-Rounder
+201,J Yadav,All-Rounder
+202,J Yadav (sub),Fielder / Substitute
+203,JA Morkel,All-Rounder
+204,JC Buttler,Batter
+205,JD Ryder,All-Rounder
+206,JD Unadkat,All-Rounder
+207,JDP Oram,All-Rounder
+208,JDS Neesham,All-Rounder
+209,JE Taylor,All-Rounder
+210,JEC Franklin,All-Rounder
+211,JH Kallis,All-Rounder
+212,JJ Bumrah,All-Rounder
+213,JJ Roy,Batter
+214,JJ van der Wath,All-Rounder
+215,JM Kemp,All-Rounder
+216,JO Holder,All-Rounder
+217,JP Duminy,All-Rounder
+218,JP Duminy (sub),Fielder / Substitute
+219,JP Faulkner,All-Rounder
+220,JR Hopes,All-Rounder
+221,JW Hastings,Bowler
+222,Jaskaran Singh,All-Rounder
+223,Joginder Sharma,All-Rounder
+224,K Goel,All-Rounder
+225,K Rabada,All-Rounder
+226,K Santokie,Bowler
+227,K Upadhyay,All-Rounder
+228,KA Pollard,All-Rounder
+229,KAJ Roach,All-Rounder
+230,KB Arun Karthik,Batter
+231,KB Arun Karthik (sub),Fielder / Substitute
+232,KC Cariappa,All-Rounder
+233,KC Sangakkara,Batter
+234,KD Karthik,Batter
+235,KH Devdhar,Fielder / Substitute
+236,KH Pandya,All-Rounder
+237,KJ Abbott,All-Rounder
+238,KK Cooper,All-Rounder
+239,KK Nair,Batter
+240,KL Rahul,Batter
+241,KM Jadhav,Batter
+242,KMDN Kulasekara,All-Rounder
+243,KP Appanna,All-Rounder
+244,KP Appanna (sub),Fielder / Substitute
+245,KP Pietersen,All-Rounder
+246,KS Williamson,All-Rounder
+247,KV Sharma,All-Rounder
+248,KW Richardson,All-Rounder
+249,Kamran Akmal,Batter
+250,Kamran Khan,All-Rounder
+251,Karanveer Singh,All-Rounder
+252,Kuldeep Yadav,All-Rounder
+253,L Ablish,All-Rounder
+254,L Balaji,All-Rounder
+255,L Ronchi,Batter
+256,LA Carseldine,All-Rounder
+257,LA Pomersbach,Batter
+258,LA Pomersbach (sub),Fielder / Substitute
+259,LH Ferguson,All-Rounder
+260,LJ Wright,All-Rounder
+261,LMP Simmons,All-Rounder
+262,LPC Silva,All-Rounder
+263,LR Shukla,All-Rounder
+264,LR Shukla (sub),Fielder / Substitute
+265,LRPL Taylor,All-Rounder
+266,M Ashwin,All-Rounder
+267,M Kaif,Batter
+268,M Kaif (sub),Fielder / Substitute
+269,M Kartik,All-Rounder
+270,M Klinger,Batter
+271,M Manhas,All-Rounder
+272,M Morkel,All-Rounder
+273,M Muralitharan,All-Rounder
+274,M Ntini,All-Rounder
+275,M Rawat,Batter
+276,M Vijay,All-Rounder
+277,M Vohra,Batter
+278,M de Lange,All-Rounder
+279,MA Agarwal,Batter
+280,MA Agarwal (sub),Fielder / Substitute
+281,MA Khote,All-Rounder
+282,MA Starc,All-Rounder
+283,MB Parmar,Bowler
+284,MC Henriques,All-Rounder
+285,MC Henriques (sub),Fielder / Substitute
+286,MC Juneja,Batter
+287,MD Mishra,Batter
+288,MDKJ Perera,Batter
+289,MEK Hussey,Batter
+290,MF Maharoof,All-Rounder
+291,MG Johnson,All-Rounder
+292,MG Neser,Bowler
+293,MJ Clarke,All-Rounder
+294,MJ Guptill,Batter
+295,MJ Henry,Bowler
+296,MJ Lumb,Batter
+297,MJ McClenaghan,All-Rounder
+298,MK Pandey,Batter
+299,MK Tiwary,All-Rounder
+300,ML Hayden,Batter
+301,MM Patel,All-Rounder
+302,MM Sharma,All-Rounder
+303,MN Samuels,All-Rounder
+304,MN van Wyk,Batter
+305,MP Stoinis,All-Rounder
+306,MR Marsh,All-Rounder
+307,MS Bisla,Batter
+308,MS Dhoni,Batter
+309,MS Gony,All-Rounder
+310,MS Wade,Batter
+311,MV Boucher,Batter
+312,Mandeep Singh,Batter
+313,Mashrafe Mortaza,All-Rounder
+314,Misbah-ul-Haq,Batter
+315,Mohammad Ashraful,Batter
+316,Mohammad Asif,All-Rounder
+317,Mohammad Hafeez,All-Rounder
+318,Mohammad Nabi,All-Rounder
+319,Mohammed Shami,All-Rounder
+320,Mohammed Siraj,Bowler
+321,Mustafizur Rahman,Bowler
+322,N Rana,All-Rounder
+323,N Saini,Batter
+324,NB Singh,Bowler
+325,ND Doshi,All-Rounder
+326,NJ Maddinson,Batter
+327,NJ Rimmington,All-Rounder
+328,NL McCullum,All-Rounder
+329,NLTC Perera,All-Rounder
+330,NLTC Perera (sub),Fielder / Substitute
+331,NM Coulter-Nile,All-Rounder
+332,NS Naik,Batter
+333,NV Ojha,Batter
+334,Niraj Patel,Batter
+335,OA Shah,Batter
+336,P Amarnath,Bowler
+337,P Awana,All-Rounder
+338,P Dogra,Batter
+339,P Dogra (sub),Fielder / Substitute
+340,P Kumar,All-Rounder
+341,P Negi,All-Rounder
+342,P Parameswaran,All-Rounder
+343,P Prasanth,Bowler
+344,P Sahu,All-Rounder
+345,P Suyal,Bowler
+346,PA Patel,Batter
+347,PA Reddy,Batter
+348,PC Valthaty,All-Rounder
+349,PD Collingwood,All-Rounder
+350,PJ Cummins,All-Rounder
+351,PJ Sangwan,All-Rounder
+352,PJ Sangwan (sub),Fielder / Substitute
+353,PM Sarvesh Kumar,All-Rounder
+354,PP Chawla,All-Rounder
+355,PP Ojha,All-Rounder
+356,PR Shah,Batter
+357,PSP Handscomb,Batter
+358,PV Tambe,All-Rounder
+359,Pankaj Singh,All-Rounder
+360,Parvez Rasool,All-Rounder
+361,Q de Kock,Batter
+362,R Ashwin,All-Rounder
+363,R Bhatia,All-Rounder
+364,R Bishnoi,Batter
+365,R Dhawan,All-Rounder
+366,R Dhawan (sub),Fielder / Substitute
+367,R Dravid,Batter
+368,R McLaren,All-Rounder
+369,R Ninan,All-Rounder
+370,R Powell (sub),Fielder / Substitute
+371,R Rampaul,All-Rounder
+372,R Sathish,All-Rounder
+373,R Sathish (sub),Fielder / Substitute
+374,R Sharma,All-Rounder
+375,R Shukla,All-Rounder
+376,R Shukla (sub),Fielder / Substitute
+377,R Tewatia,All-Rounder
+378,R Vinay Kumar,All-Rounder
+379,R Vinay Kumar (sub),Fielder / Substitute
+380,RA Jadeja,All-Rounder
+381,RA Jadeja (sub),Fielder / Substitute
+382,RA Shaikh,Bowler
+383,RA Tripathi,All-Rounder
+384,RD Chahar,All-Rounder
+385,RE Levi,Batter
+386,RE van der Merwe,All-Rounder
+387,RG More,All-Rounder
+388,RG Sharma,All-Rounder
+389,RJ Harris,All-Rounder
+390,RJ Peterson,All-Rounder
+391,RJ Quiney,Batter
+392,RN ten Doeschate,All-Rounder
+393,RP Singh,All-Rounder
+394,RR Bhatkal,All-Rounder
+395,RR Bose,Bowler
+396,RR Pant,Batter
+397,RR Powar,All-Rounder
+398,RR Raje,All-Rounder
+399,RR Rossouw,Batter
+400,RR Rossouw (sub),Fielder / Substitute
+401,RR Sarwan,Batter
+402,RS Bopara,All-Rounder
+403,RS Gavaskar,All-Rounder
+404,RS Sodhi,Batter
+405,RT Ponting,Batter
+406,RV Gomez,All-Rounder
+407,RV Uthappa,Batter
+408,RW Price,Bowler
+409,Rashid Khan,All-Rounder
+410,S Anirudha,Batter
+411,S Aravind,All-Rounder
+412,S Badree,All-Rounder
+413,S Badrinath,Batter
+414,S Chanderpaul,Batter
+415,S Dhawan,All-Rounder
+416,S Dhawan (sub),Fielder / Substitute
+417,S Gopal,All-Rounder
+418,S Kaul,All-Rounder
+419,S Kaushik,All-Rounder
+420,S Ladda,All-Rounder
+421,S Nadeem,All-Rounder
+422,S Narwal,All-Rounder
+423,S Rana,All-Rounder
+424,S Randiv,All-Rounder
+425,S Sohal,Batter
+426,S Sreesanth,All-Rounder
+427,S Sriram,All-Rounder
+428,S Tyagi,All-Rounder
+429,S Vidyut,All-Rounder
+430,SA Abbott,All-Rounder
+431,SA Asnodkar,Batter
+432,SA Yadav,All-Rounder
+433,SB Bangar,All-Rounder
+434,SB Jakati,All-Rounder
+435,SB Joshi,All-Rounder
+436,SB Styris,All-Rounder
+437,SB Wagh,All-Rounder
+438,SC Ganguly,All-Rounder
+439,SD Chitnis,All-Rounder
+440,SE Bond,All-Rounder
+441,SE Marsh,Batter
+442,SJ Srivastava,All-Rounder
+443,SK Raina,All-Rounder
+444,SK Trivedi,All-Rounder
+445,SK Warne,All-Rounder
+446,SL Malinga,All-Rounder
+447,SM Boland,Bowler
+448,SM Harwood,All-Rounder
+449,SM Katich,Batter
+450,SM Pollock,All-Rounder
+451,SMSM Senanayake,All-Rounder
+452,SN Khan,Batter
+453,SN Thakur,All-Rounder
+454,SP Fleming,Batter
+455,SP Goswami,Batter
+456,SP Jackson,Batter
+457,SP Narine,All-Rounder
+458,SPD Smith,All-Rounder
+459,SR Tendulkar,All-Rounder
+460,SR Watson,All-Rounder
+461,SS Agarwal,Bowler
+462,SS Iyer,Batter
+463,SS Mundhe,Bowler
+464,SS Sarkar,Bowler
+465,SS Shaikh,Batter
+466,SS Tiwary,Batter
+467,ST Jayasuriya,All-Rounder
+468,STR Binny,All-Rounder
+469,SV Samson,Batter
+470,SW Billings,Batter
+471,SW Tait,All-Rounder
+472,Sachin Baby,All-Rounder
+473,Salman Butt,Batter
+474,Sandeep Sharma,All-Rounder
+475,Shahid Afridi,All-Rounder
+476,Shakib Al Hasan,All-Rounder
+477,Shakib Al Hasan (sub),Fielder / Substitute
+478,Shivam Sharma,All-Rounder
+479,Shoaib Ahmed,All-Rounder
+480,Shoaib Akhtar,All-Rounder
+481,Shoaib Malik,All-Rounder
+482,Shoaib Malik (sub),Fielder / Substitute
+483,Sohail Tanvir,All-Rounder
+484,Sunny Gupta,All-Rounder
+485,Sunny Singh,Batter
+486,Swapnil Singh,All-Rounder
+487,T Henderson,All-Rounder
+488,T Kohli,Batter
+489,T Kohli (sub),Fielder / Substitute
+490,T Mishra,Fielder / Substitute
+491,T Natarajan,Bowler
+492,T Shamsi,Bowler
+493,T Taibu,Batter
+494,T Thushara,All-Rounder
+495,TA Boult,All-Rounder
+496,TD Paine,Batter
+497,TG Southee,All-Rounder
+498,TL Suman,All-Rounder
+499,TM Dilshan,All-Rounder
+500,TM Dilshan (sub),Fielder / Substitute
+501,TM Head,All-Rounder
+502,TM Srivastava,Batter
+503,TP Sudhindra,All-Rounder
+504,TR Birt,Batter
+505,TS Mills,All-Rounder
+506,Tejas Baroka,Bowler
+507,U Kaul,Batter
+508,UA Birla,Batter
+509,UBT Chand,Batter
+510,UBT Chand (sub),Fielder / Substitute
+511,UT Khawaja,Batter
+512,UT Yadav,All-Rounder
+513,Umar Gul,All-Rounder
+514,V Kohli,All-Rounder
+515,V Pratap Singh,All-Rounder
+516,V Sehwag,All-Rounder
+517,V Shankar,All-Rounder
+518,V Shankar (sub),Fielder / Substitute
+519,VH Zol,Batter
+520,VR Aaron,All-Rounder
+521,VRV Singh,All-Rounder
+522,VS Malik,All-Rounder
+523,VS Yeligati,All-Rounder
+524,VVS Laxman,Batter
+525,VY Mahesh,All-Rounder
+526,Vishnu Vinod,Batter
+527,W Jaffer,Batter
+528,WA Mota,All-Rounder
+529,WD Parnell,All-Rounder
+530,WD Parnell (sub),Fielder / Substitute
+531,WP Saha,Batter
+532,WP Saha (sub),Fielder / Substitute
+533,WPUJC Vaas,All-Rounder
+534,Washington Sundar,All-Rounder
+535,X Thalaivan Sargunam,Batter
+536,Y Gnaneswara Rao,All-Rounder
+537,Y Nagar,All-Rounder
+538,Y Nagar (sub),Fielder / Substitute
+539,Y Venugopal Rao,All-Rounder
+540,YA Abdulla,All-Rounder
+541,YK Pathan,All-Rounder
+542,YS Chahal,All-Rounder
+543,YV Takawale,Batter
+544,Yashpal Singh,Batter
+545,Younis Khan,Batter
+546,Yuvraj Singh,All-Rounder
+547,Z Khan,All-Rounder
